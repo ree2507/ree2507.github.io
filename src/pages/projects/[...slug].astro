@@ -10,14 +10,17 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, year, role, stack } = entry.data;
+const { title, period, role, stack, repo } = entry.data;
 ---
 
 <Base title={`${title} | ${site.name}`}>
   <article>
     <a class="back" href="/projects/">Projects</a>
     <h1>{title}</h1>
-    <p class="article-meta">{year} · {role} · {stack.join(', ')}</p>
+    <p class="article-meta">
+      {period} · {role} · {stack.join(', ')}
+      {repo && <> · <a href={repo}>Repository</a></>}
+    </p>
     <div class="prose">
       <Content />
     </div>

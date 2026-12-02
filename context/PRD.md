@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain ketiga diterapkan 2 Des 2026. Konten project dan writing masih placeholder.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keempat diterapkan 2 Des 2026. Konten project sudah asli; writing masih placeholder.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -27,7 +27,7 @@ Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email reyha
 
 ## 4. Konten
 
-Project dan post 100% dummy: judul project pun dummy (bukan nama repo asli), 3 project + 3 post contoh. About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
+Project sudah memakai data asli: Virognosis, Lero Tatari, dan Otomasi Pemilahan Sampah. Post masih 100% dummy (3 post contoh). About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
 Konten project dan post hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
 
 ## 5. Stack & teknis
@@ -82,7 +82,7 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 ## 10. Open items
 
 - Detail konten asli (menyusul dari Rey).
-- Foto profil asli (placeholder monogram sementara).
+- Link repo untuk Virognosis (menyusul).
 
 ## 11. Revisi (2 Des 2026)
 
@@ -114,3 +114,13 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - BPS menjadi Badan Pusat Statistik Provinsi Sulawesi Tengah · Intern, lokasi Palu, Indonesia.
 - Competition menjadi Programming Division · GEMASTIK XVIII 2025 · Kemendiktisaintek.
 - Deutsch (beginner) ditambahkan.
+
+## 14. Revisi keempat (2 Des 2026)
+
+- Foto profil asli dipasang di hero (`public/profil.jpg`, crop persegi 192px).
+- Baris ajakan hire di hero diganti.
+- Role experience memakai Title Case: Backend Engineer, Machine Learning Engineer.
+- Education menjadi Aug 2023 - now.
+- Threads menjadi @reyhandny_; Instagram tetap @reyhandny.
+- Bullet Backend Engineer digeneralisasi, tidak lagi menyebut proyek Desa Lero Tatari.
+- Projects diisi 3 proyek asli dengan periode dan link repo; 3 proyek dummy dihapus. Frontmatter project memakai `date` (tanggal mulai, untuk grouping dan urutan) dan `period` (rentang tampilan).

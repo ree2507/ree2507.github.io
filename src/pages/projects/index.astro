@@ -3,8 +3,12 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { site } from '../../site';
 
-const projects = (await getCollection('projects')).sort((a, b) => b.data.year - a.data.year);
-const years = [...new Set(projects.map((project) => project.data.year))].sort((a, b) => b - a);
+const projects = (await getCollection('projects')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+const years = [...new Set(projects.map((project) => project.data.date.getFullYear()))].sort(
+  (a, b) => b - a
+);
 ---
 
 <Base title={`Projects | ${site.name}`}>
@@ -14,11 +18,11 @@ const years = [...new Set(projects.map((project) => project.data.year))].sort((a
       <h2 class="year-heading">{year}</h2>
       <ul class="entries">
         {projects
-          .filter((project) => project.data.year === year)
+          .filter((project) => project.data.date.getFullYear() === year)
           .map((project) => (
             <li>
               <a class="entry-title" href={`/projects/${project.id}/`}>{project.data.title}</a>
-              <span class="entry-meta">{project.data.role}</span>
+              <span class="entry-meta">{project.data.period} · {project.data.role}</span>
               <p class="entry-summary">{project.data.summary}</p>
             </li>
           ))}

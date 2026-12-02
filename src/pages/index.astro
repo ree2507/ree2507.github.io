@@ -17,19 +17,20 @@ const experience = [
     ],
   },
   {
-    role: 'Backend engineer',
+    role: 'Backend Engineer',
     org: 'Freelance',
     type: 'Self-employed',
     place: 'Remote, Indonesia',
     period: 'Oct 2026 - now',
     points: [
-      'Built the Laravel REST API and MySQL schema for the Desa Lero Tatari village profile and CMS, covering officials, demographics, news, tourism, and user management.',
-      'Implemented Sanctum token authentication with super admin and operator roles.',
-      'Added a single public endpoint that returns all landing page data in one request.',
+      'Build Laravel REST APIs backed by MySQL, covering authentication, role-based authorization, and CRUD for content managed through an admin CMS.',
+      'Implement token authentication with Sanctum and separate access levels for super admins and operators.',
+      'Validate and sanitize every write at the API boundary before it reaches the database.',
+      'Write Pest feature tests and keep static analysis and code style checks running in CI.',
     ],
   },
   {
-    role: 'Machine learning engineer',
+    role: 'Machine Learning Engineer',
     org: 'Badan Pusat Statistik Provinsi Sulawesi Tengah',
     type: 'Intern',
     place: 'Palu, Indonesia',
@@ -46,12 +47,11 @@ const experience = [
 
 <Base>
   <section class="hero">
-    <!-- Initials placeholder; swap for <img src="/profile.jpg" alt="..."> when the photo exists. -->
-    <div class="avatar" aria-hidden="true">RD</div>
+    <img class="avatar" src="/profil.jpg" width="96" height="96" fetchpriority="high" alt="Portrait of Reyhan Dany">
     <div>
       <h1>{site.fullName}</h1>
       <p class="roles">{site.role}</p>
-      <p>I'm unemployed right now, hire me so i can make some money.</p>
+      <p>unemployed, ugly, and broke af. hire me pls, i need money.</p>
     </div>
   </section>
 
@@ -88,7 +88,7 @@ const experience = [
   <h2>Education</h2>
   <article class="job">
     <h3>S1 Informatics Engineering · Tadulako University</h3>
-    <p class="job-meta">Palu, Indonesia · 2023 - now</p>
+    <p class="job-meta">Palu, Indonesia · Aug 2023 - now</p>
   </article>
 
   <h2>Languages</h2>
