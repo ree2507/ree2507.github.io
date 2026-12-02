@@ -1,6 +1,6 @@
-# PRD — Personal Portfolio
+# PRD: Personal Portfolio
 
-- Status: keputusan desain disetujui via interview; implementasi **belum dimulai** (menunggu go-ahead).
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Konten masih placeholder.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -28,13 +28,13 @@ Kontak di footer & about: email, LinkedIn, GitHub, Instagram, Threads.
 
 ## 4. Konten
 
-100% dummy — judul project pun dummy (bukan nama repo asli), 3 project + 3 post contoh.
+100% dummy: judul project pun dummy (bukan nama repo asli), 3 project + 3 post contoh.
 Konten hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
 
 ## 5. Stack & teknis
 
 - Astro 7.4.x, output statis, MD content collections (`src/content/projects`, `src/content/writing`) dengan schema frontmatter.
-- Node 22.23.5 (`~/.local/share/node-v22.23.5/bin`) — memenuhi engine Astro ≥22.23.4.
+- Node 22.23.5 (`~/.local/share/node-v22.23.5/bin`), memenuhi engine Astro ≥22.23.4.
 - Nol JS framework. Satu-satunya JS: theme toggle inline (~20 baris), persist `localStorage`, ikut `prefers-color-scheme` pada kunjungan pertama, anti-FOUC.
 - CSS manual, satu stylesheet, CSS variables untuk dua tema. Tanpa Tailwind.
 - Font Inconsolata via `@fontsource` (self-host).
@@ -69,7 +69,7 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 - CMS, komentar, newsletter, search
 - Analytics
 - RSS (bisa ditambah nanti ±10 baris)
-- SEO lanjutan — kecuali OG tags + sitemap, yang tetap dipasang karena murah
+- SEO lanjutan, kecuali OG tags + sitemap, yang tetap dipasang karena murah
 
 ## 9. Rencana verifikasi
 
