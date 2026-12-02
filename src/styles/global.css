@@ -301,7 +301,6 @@ hr {
   height: 112px;
   object-fit: cover;
   border: 1px solid var(--muted);
-  border-radius: 50%;
 }
 
 /* Entry lists on home, projects and writing */
