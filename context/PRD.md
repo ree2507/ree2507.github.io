@@ -19,7 +19,7 @@ Recruiter & hiring manager (prioritas), klien freelance, dan siapa pun yang mene
 | `/` | Foto placeholder + nama lengkap + role + ajakan hire, about (deskripsi, experience, competition, skills, education, languages), ikon sosial di header |
 | `/projects` | List per tahun; tiap item → case study |
 | `/projects/[slug]` | Case study: meta (title, year, role, stack, links) + body `Context / What I did / Result` |
-| `/writing` | List post, dikelompokkan per tahun |
+| `/writing` (Blog) | List post, dikelompokkan per tahun |
 | `/writing/[slug]` | Post markdown bebas |
 | `/404` | Halaman standar |
 
@@ -108,3 +108,9 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - Bagian Competition ditambahkan di bawah Experience (Competitive Programming · GEMASTIK XVIII 2025).
 - Skills: YOLO dihapus; Hugging Face, LangChain, pandas, NumPy, Matplotlib dan FastAPI ditambahkan; REST APIs diganti FastAPI.
 - Selected Work dan Writing dihapus dari home.
+- Nav dan judul halaman "Writing" diganti "Blog" (route tetap `/writing/`).
+- Role "Open source contributor" diganti "Software Maintainer" di hero dan experience.
+- Periode Software Maintainer menjadi Nov 2026 - now, Backend engineer menjadi Oct 2026 - now.
+- BPS menjadi Badan Pusat Statistik Provinsi Sulawesi Tengah · Intern, lokasi Palu, Indonesia.
+- Competition menjadi Programming Division · GEMASTIK XVIII 2025 · Kemendiktisaintek.
+- Bahasa Jerman (beginner) ditambahkan.

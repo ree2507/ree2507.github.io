@@ -5,9 +5,9 @@ export const site = {
   name: 'Rey',
   fullName: 'Reyhan Dany A.H. Mohammad',
   title: 'Rey | Portfolio',
-  description: 'Portfolio and writing of Reyhan Dany, machine learning and backend engineer.',
+  description: 'Portfolio and blog of Reyhan Dany, machine learning and backend engineer.',
   url: 'https://ree2507.github.io',
-  role: 'Machine learning engineer | Backend engineer | Open source contributor on GitHub',
+  role: 'Machine learning engineer | Backend engineer | Software Maintainer',
   contacts: [
     { label: 'GitHub', href: 'https://github.com/ree2507', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/reyhandany/', icon: 'linkedin' },

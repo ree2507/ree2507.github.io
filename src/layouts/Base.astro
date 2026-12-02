@@ -10,7 +10,7 @@ const path = Astro.url.pathname;
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/projects/', label: 'Projects' },
-  { href: '/writing/', label: 'Writing' },
+  { href: '/writing/', label: 'Blog' },
 ];
 const isCurrent = (href) => (href === '/' ? path === '/' : path === href || path.startsWith(href));
 ---
