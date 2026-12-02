@@ -34,5 +34,5 @@ const years = [...new Set(posts.map((post) => post.data.date.getFullYear()))].so
       </ul>
     </section>
   ))}
-  {posts.length === 0 && <p>Nothing here yet.</p>}
+  {posts.length === 0 && <p>No post yet</p>}
 </Base>

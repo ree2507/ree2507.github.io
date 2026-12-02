@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keempat diterapkan 2 Des 2026. Konten project sudah asli; writing masih placeholder.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain kelima diterapkan 3 Des 2026. Konten project sudah asli; blog masih kosong.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -27,7 +27,7 @@ Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email reyha
 
 ## 4. Konten
 
-Project sudah memakai data asli: Virognosis, Lero Tatari, dan Otomasi Pemilahan Sampah. Post masih 100% dummy (3 post contoh). About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
+Project sudah memakai data asli: Virognosis, Lero Tatari, dan Otomasi Pemilahan Sampah. Belum ada post; halaman blog hanya menampilkan "No post yet". About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
 Konten project dan post hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
 
 ## 5. Stack & teknis
@@ -124,3 +124,8 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - Threads menjadi @reyhandny_; Instagram tetap @reyhandny.
 - Bullet Backend Engineer digeneralisasi, tidak lagi menyebut proyek Desa Lero Tatari.
 - Projects diisi 3 proyek asli dengan periode dan link repo; 3 proyek dummy dihapus. Frontmatter project memakai `date` (tanggal mulai, untuk grouping dan urutan) dan `period` (rentang tampilan).
+
+## 15. Revisi kelima (3 Des 2026)
+
+- Foto profil diperbesar dari 96px ke 112px (80px di mobile); file crop diperbarui ke 224px.
+- Tiga post dummy dihapus; halaman Blog menampilkan "No post yet".

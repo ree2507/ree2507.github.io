@@ -13,7 +13,7 @@ Node 22.23.4 or newer is required by Astro 7.
 
 ## Content
 
-Project copy is real (`src/content/projects/`). Writing posts are still placeholder (lorem ipsum). The home about copy (description, experience, competition, skills, education, languages) is filled in `src/pages/index.astro`.
+Project copy is real (`src/content/projects/`). The blog is empty and shows "No post yet" until posts land. The home about copy (description, experience, competition, skills, education, languages) is filled in `src/pages/index.astro`.
 
 - `src/content/projects/*.md`: case studies. Frontmatter has title, date, period, role, stack, summary and optional repo/live links. `period` is the range shown on the page (e.g. Mar 2026 - May 2026); `date` is the start date and drives the list grouping and order. The body uses Context / What I did / Result headings.
 - `src/content/writing/*.md`: posts with title, date and summary frontmatter.
@@ -40,6 +40,6 @@ Project copy is real (`src/content/projects/`). Writing posts are still placehol
 - No client-side framework. The only JavaScript is the theme toggle, inline.
 - Social profiles are icon links in the header, each with an accessible name; the email is a `mailto:` link.
 - About content sits on the home page; there is no separate About route, as the owner asked.
-- The profile photo is `public/profil.jpg`, a 192px square crop rendered at 96px; the source `profil.jpeg` stays out of the repo.
+- The profile photo is `public/profil.jpg`, a 224px square crop rendered at 112px; the source `profil.jpeg` stays out of the repo.
 
 Design read: portfolio and blog for recruiters and clients, minimal typographic language, ENERGY 1 / RHYTHM 1 / MOTION 1.
