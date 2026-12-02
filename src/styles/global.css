@@ -49,10 +49,12 @@ a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
+  transition: color 0.15s ease, text-decoration-thickness 0.15s ease;
 }
 
 a:hover {
   color: var(--accent);
+  text-decoration-thickness: 2px;
 }
 
 :focus-visible {
@@ -99,6 +101,7 @@ a:hover {
 
 .site-name:hover {
   color: var(--text);
+  text-decoration: underline;
 }
 
 .site-header nav {
@@ -106,42 +109,92 @@ a:hover {
   gap: 1.25rem;
 }
 
+/* Underline fades in on hover; transparent decoration keeps the layout stable. */
 .site-header nav a {
-  text-decoration: none;
   padding-block: 0.55rem;
+  text-decoration-color: transparent;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
 .site-header nav a:hover {
-  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 .site-header nav a[aria-current='page'] {
   color: var(--accent);
-  text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
+.social {
+  display: flex;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social li {
+  margin: 0;
+}
+
+.social a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem;
+  color: var(--muted);
+}
+
+/* Hit areas reach 44px; the 12px gap keeps neighbouring targets apart. */
+.social a::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+}
+
+.social a:hover {
+  color: var(--accent);
+}
+
+.social svg {
+  display: block;
 }
 
 .theme-toggle {
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin-left: 0.25rem;
-  padding: 0.3rem 0.55rem;
-  font: inherit;
-  font-size: 0.8125rem;
-  line-height: 1;
-  color: var(--muted);
+  padding: 0.4rem;
   background: none;
+  color: var(--muted);
   border: 1px solid var(--muted);
   cursor: pointer;
 }
 
-/* Expand the hit area to 44px without bloating the visual box. */
+/* Hit area reaches 44px without changing the visual box. */
 .theme-toggle::after {
   content: '';
   position: absolute;
-  inset: -12px -12px -12px 0;
+  inset: -7px -7px -7px -4px;
 }
 
 .theme-toggle:hover {
   color: var(--text);
+}
+
+.icon-moon {
+  display: none;
+}
+
+[data-theme='dark'] .icon-sun {
+  display: none;
+}
+
+[data-theme='dark'] .icon-moon {
+  display: block;
 }
 
 /* Main */
@@ -215,9 +268,44 @@ hr {
 
 /* Home */
 
-.lede {
-  max-width: 40rem;
-  font-size: 1.125rem;
+.hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+}
+
+.hero p {
+  margin: 0 0 0.35rem;
+}
+
+.fullname {
+  font-weight: 700;
+}
+
+.roles,
+.affiliation {
+  color: var(--muted);
+}
+
+.affiliation {
+  font-size: 0.9375rem;
+}
+
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: 1.25rem;
 }
 
 /* Entry lists on home, projects and writing */
@@ -270,36 +358,31 @@ hr {
   color: var(--muted);
 }
 
+.email-line {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
 /* Footer */
 
 .site-footer {
   margin-top: 4rem;
-  border-top: 1px solid var(--border);
   padding-block: 1.5rem 3rem;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 
-.contacts {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 0.75rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.5rem;
-}
-
-.contacts li {
+.site-footer p {
   margin: 0;
 }
 
-.contacts a {
-  color: var(--text);
-}
+/* Motion */
 
-.placeholder-note {
-  margin: 0;
-  font-size: 0.8125rem;
+@media (prefers-reduced-motion: reduce) {
+  a,
+  .site-header nav a {
+    transition: none;
+  }
 }
 
 /* Mobile */
@@ -322,7 +405,24 @@ hr {
     width: 100%;
   }
 
+  .social {
+    order: 4;
+    width: 100%;
+  }
+
   h1 {
     margin-top: 2rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .avatar {
+    width: 64px;
+    height: 64px;
+    font-size: 1rem;
   }
 }

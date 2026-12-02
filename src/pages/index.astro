@@ -10,12 +10,16 @@ const posts = (await getCollection('writing')).sort(
 ---
 
 <Base>
-  <h1>{site.name}</h1>
-  <p class="lede">Placeholder tagline. One line about what you do, coming with the real copy.</p>
-  <p>
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae orci nibh, sed
-    tincidunt ligula. Placeholder intro paragraph until the real one is written.
-  </p>
+  <section class="hero">
+    <!-- Initials placeholder; swap for <img src="/profile.jpg" alt="..."> when the photo exists. -->
+    <div class="avatar" aria-hidden="true">RD</div>
+    <div>
+      <h1>Hi there, i'm Rey.</h1>
+      <p class="fullname">{site.fullName}</p>
+      <p class="roles">{site.role}</p>
+      <p class="affiliation">{site.affiliation}</p>
+    </div>
+  </section>
 
   <h2>Selected work</h2>
   <ul class="entries">

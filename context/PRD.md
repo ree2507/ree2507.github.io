@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Konten masih placeholder.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain pertama diterapkan 2 Des 2026. Konten masih placeholder.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -16,7 +16,7 @@ Recruiter & hiring manager (prioritas), klien freelance, dan siapa pun yang mene
 
 | Route | Isi |
 |---|---|
-| `/` | Nama besar + tagline mono, intro singkat, Selected Work (3 project → case study), Latest Writing (3 post), footer kontak |
+| `/` | Sapaan + foto placeholder + nama lengkap + role, Selected Work (3 project → case study), Latest Writing (3 post), ikon sosial di header |
 | `/projects` | List per tahun; tiap item → case study |
 | `/projects/[slug]` | Case study: meta (title, year, role, stack, links) + body `Context / What I did / Result` |
 | `/writing` | List post, dikelompokkan per tahun |
@@ -24,7 +24,7 @@ Recruiter & hiring manager (prioritas), klien freelance, dan siapa pun yang mene
 | `/about` | Bio + experience + link CV (placeholder) + kontak |
 | `/404` | Halaman standar |
 
-Kontak di footer & about: email, LinkedIn, GitHub, Instagram, Threads.
+Kontak: ikon sosial di header dan about (GitHub, LinkedIn, Instagram, Threads, email placeholder).
 
 ## 4. Konten
 
@@ -39,7 +39,8 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 - CSS manual, satu stylesheet, CSS variables untuk dua tema. Tanpa Tailwind.
 - Font Inconsolata via `@fontsource` (self-host).
 - Palette terang: `#fff` bg / `#000` teks / `#999` muted / `#e6e6e6` border + satu aksen; dark setara.
-- Tanpa foto profil, tanpa logo bergambar; favicon monogram SVG sederhana.
+- Foto profil: placeholder monogram sampai foto asli ada; tanpa logo bergambar; favicon monogram SVG sederhana.
+- Animasi hover ringan pada link (warna + underline), dimatikan untuk `prefers-reduced-motion`.
 
 ## 6. Deploy
 
@@ -81,5 +82,14 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 
 ## 10. Open items
 
-- Konfirmasi go-ahead implementasi + izin membuat repo public `ree2507.github.io` & push.
 - Detail konten asli (menyusul dari Rey).
+- Foto profil asli (placeholder monogram sementara).
+- Email asli (saat ini placeholder).
+
+## 11. Revisi (2 Des 2026)
+
+- Navbar brand diganti dari "Rey" menjadi "Home".
+- Home: sapaan "Hi there, i'm Rey.", nama lengkap, role, afiliasi kampus; foto profil placeholder.
+- Link sosial pindah dari footer ke header sebagai ikon; footer tinggal copyright.
+- Toggle tema menjadi ikon matahari/bulan.
+- Animasi hover pada link.

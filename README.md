@@ -17,14 +17,15 @@ All copy is placeholder (lorem ipsum) until the real content lands.
 
 - `src/content/projects/*.md`: case studies. Frontmatter has title, year, role, stack, summary and optional repo/live links. The body uses Context / What I did / Result headings.
 - `src/content/writing/*.md`: posts with title, date and summary frontmatter.
-- `src/site.ts`: site name, description and the contact list. A contact without `href` renders as plain text, so a placeholder never becomes a dead link. Add `href` to make it a link.
+- `src/site.ts`: site name, full name, role line and the social contacts (GitHub, LinkedIn, Instagram, Threads, dummy email). The email is a placeholder until the real address is set.
 
 ## Structure
 
-- `src/pages/index.astro`: home, selected work and latest writing
+- `src/pages/index.astro`: home, hero with avatar placeholder, selected work and latest writing
 - `src/pages/projects/`: list and `[...slug].astro` case study template
 - `src/pages/writing/`: list and `[...slug].astro` post template
 - `src/pages/about.astro`, `src/pages/404.astro`
+- `src/components/SocialLinks.astro`: icon links for the social profiles
 - `src/layouts/Base.astro`: head, header, footer, theme toggle
 - `src/styles/global.css`: the entire stylesheet
 - `.github/workflows/deploy.yml`: build and deploy to GitHub Pages on push to main
@@ -32,10 +33,12 @@ All copy is placeholder (lorem ipsum) until the real content lands.
 ## Design decisions
 
 - One monospace family (Inconsolata) everywhere: the owner's chosen identity, after the yggdrasil.id reference. The mono type and whitespace are the whole aesthetic.
-- Light theme by default; the toggle switches to dark, persists in localStorage, and the first visit follows the system preference.
+- Light theme by default; the toggle is an icon button that switches to dark, persists in localStorage, and the first visit follows the system preference.
 - The accent colour appears only on the current nav item, link hover and focus outlines. Everything else is neutral.
-- Entries are grouped by year in plain lists. No cards, no images, no animation. The content is the design.
+- Links animate colour and underline on hover, as the owner asked. The transition is skipped under `prefers-reduced-motion`.
+- Entries are grouped by year in plain lists. No cards, no images, no page animation. The content is the design.
 - No client-side framework. The only JavaScript is the theme toggle, inline.
-- Placeholder contacts render as text, not links, so no control is dead while the real handles are missing.
+- Social profiles are icon links in the header, each with an accessible name; the email is a dummy address until the real one exists.
+- The profile photo is an initials placeholder (`.avatar` in `src/pages/index.astro`); swap it for an `<img>` when the real photo exists.
 
 Design read: portfolio and blog for recruiters and clients, minimal typographic language, ENERGY 1 / RHYTHM 1 / MOTION 1.

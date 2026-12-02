@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import { site } from '../site';
+
+const email = site.contacts.find((contact) => contact.icon === 'mail');
 ---
 
 <Base title={`About | ${site.name}`}>
@@ -24,17 +27,11 @@ import { site } from '../site';
     </ul>
 
     <h2>Contact</h2>
-    <ul class="contacts">
-      {site.contacts.map((contact) =>
-        contact.href ? (
-          <li><a href={contact.href}>{contact.label}</a></li>
-        ) : (
-          <li>{contact.label}: {contact.text}</li>
-        )
-      )}
-    </ul>
-    <p class="placeholder-note">
-      Contact details are placeholders until the real ones are added.
-    </p>
+    <SocialLinks />
+    {email && (
+      <p class="email-line">
+        Email: <a href={email.href}>{email.href.replace('mailto:', '')}</a> (placeholder)
+      </p>
+    )}
   </div>
 </Base>
