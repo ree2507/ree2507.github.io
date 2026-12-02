@@ -113,4 +113,4 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - Periode Software Maintainer menjadi Nov 2026 - now, Backend engineer menjadi Oct 2026 - now.
 - BPS menjadi Badan Pusat Statistik Provinsi Sulawesi Tengah · Intern, lokasi Palu, Indonesia.
 - Competition menjadi Programming Division · GEMASTIK XVIII 2025 · Kemendiktisaintek.
-- Bahasa Jerman (beginner) ditambahkan.
+- Deutsch (beginner) ditambahkan.
