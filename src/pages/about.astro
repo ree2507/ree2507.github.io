@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+---
+
+<Base title={`About | ${site.name}`}>
+  <h1>About</h1>
+  <div class="prose">
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae orci nibh, sed
+      tincidunt ligula. Placeholder bio until the real one is written.
+    </p>
+
+    <h2>Experience</h2>
+    <ul>
+      <li>
+        <strong>Placeholder role</strong>, Placeholder Org, 2025-present. Lorem ipsum dolor sit
+        amet, consectetur adipiscing elit.
+      </li>
+      <li>
+        <strong>Placeholder role</strong>, Placeholder Org, 2023-2025. Sed do eiusmod tempor
+        incididunt ut labore.
+      </li>
+    </ul>
+
+    <h2>Contact</h2>
+    <ul class="contacts">
+      {site.contacts.map((contact) =>
+        contact.href ? (
+          <li><a href={contact.href}>{contact.label}</a></li>
+        ) : (
+          <li>{contact.label}: {contact.text}</li>
+        )
+      )}
+    </ul>
+    <p class="placeholder-note">
+      Contact details are placeholders until the real ones are added.
+    </p>
+  </div>
+</Base>

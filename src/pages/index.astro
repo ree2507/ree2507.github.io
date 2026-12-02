@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../site';
+
+const projects = (await getCollection('projects')).sort((a, b) => b.data.year - a.data.year);
+const posts = (await getCollection('writing')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+---
+
+<Base>
+  <h1>{site.name}</h1>
+  <p class="lede">Placeholder tagline. One line about what you do, coming with the real copy.</p>
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae orci nibh, sed
+    tincidunt ligula. Placeholder intro paragraph until the real one is written.
+  </p>
+
+  <h2>Selected work</h2>
+  <ul class="entries">
+    {projects.slice(0, 3).map((project) => (
+      <li>
+        <a class="entry-title" href={`/projects/${project.id}/`}>{project.data.title}</a>
+        <span class="entry-meta">{project.data.year}</span>
+        <p class="entry-summary">{project.data.summary}</p>
+      </li>
+    ))}
+  </ul>
+  {projects.length === 0 && <p>Nothing here yet.</p>}
+
+  <h2>Writing</h2>
+  <ul class="entries">
+    {posts.slice(0, 3).map((post) => (
+      <li>
+        <a class="entry-title" href={`/writing/${post.id}/`}>{post.data.title}</a>
+        <span class="entry-meta">
+          {post.data.date.toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'short',
+            day: 'numeric',
+          })}
+        </span>
+        <p class="entry-summary">{post.data.summary}</p>
+      </li>
+    ))}
+  </ul>
+  {posts.length === 0 && <p>Nothing here yet.</p>}
+</Base>

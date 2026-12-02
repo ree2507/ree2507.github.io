@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../../site';
+
+const posts = (await getCollection('writing')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+const years = [...new Set(posts.map((post) => post.data.date.getFullYear()))].sort(
+  (a, b) => b - a
+);
+---
+
+<Base title={`Writing | ${site.name}`}>
+  <h1>Writing</h1>
+  {years.map((year) => (
+    <section>
+      <h2 class="year-heading">{year}</h2>
+      <ul class="entries">
+        {posts
+          .filter((post) => post.data.date.getFullYear() === year)
+          .map((post) => (
+            <li>
+              <a class="entry-title" href={`/writing/${post.id}/`}>{post.data.title}</a>
+              <span class="entry-meta">
+                {post.data.date.toLocaleDateString('en-US', {
+                  month: 'short',
+                  day: 'numeric',
+                })}
+              </span>
+              <p class="entry-summary">{post.data.summary}</p>
+            </li>
+          ))}
+      </ul>
+    </section>
+  ))}
+  {posts.length === 0 && <p>Nothing here yet.</p>}
+</Base>

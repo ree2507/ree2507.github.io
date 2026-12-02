@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../../site';
+
+const projects = (await getCollection('projects')).sort((a, b) => b.data.year - a.data.year);
+const years = [...new Set(projects.map((project) => project.data.year))].sort((a, b) => b - a);
+---
+
+<Base title={`Projects | ${site.name}`}>
+  <h1>Projects</h1>
+  {years.map((year) => (
+    <section>
+      <h2 class="year-heading">{year}</h2>
+      <ul class="entries">
+        {projects
+          .filter((project) => project.data.year === year)
+          .map((project) => (
+            <li>
+              <a class="entry-title" href={`/projects/${project.id}/`}>{project.data.title}</a>
+              <span class="entry-meta">{project.data.role}</span>
+              <p class="entry-summary">{project.data.summary}</p>
+            </li>
+          ))}
+      </ul>
+    </section>
+  ))}
+  {projects.length === 0 && <p>Nothing here yet.</p>}
+</Base>
