@@ -21,7 +21,7 @@ Project copy is real (`src/content/projects/`). The blog is empty and shows "No 
 
 ## Structure
 
-- `src/pages/index.astro`: home, hero with profile photo, about (description, experience, competition, skills, education, languages)
+- `src/pages/index.astro`: home, hero with initials avatar placeholder, about (description, experience, competition, skills, education, languages)
 - `src/pages/projects/`: list and `[...slug].astro` case study template
 - `src/pages/writing/`: list and `[...slug].astro` post template
 - `src/pages/404.astro`
@@ -40,6 +40,6 @@ Project copy is real (`src/content/projects/`). The blog is empty and shows "No 
 - No client-side framework. The only JavaScript is the theme toggle, inline.
 - Social profiles are icon links in the header, each with an accessible name; the email is a `mailto:` link.
 - About content sits on the home page; there is no separate About route, as the owner asked.
-- The profile photo is `public/profil.jpg`, a 224px square crop rendered at 112px; the source `profil.jpeg` stays out of the repo.
+- The profile photo is an initials placeholder (`.avatar` in `src/pages/index.astro`); swap it for an `<img>` when the right photo exists.
 
 Design read: portfolio and blog for recruiters and clients, minimal typographic language, ENERGY 1 / RHYTHM 1 / MOTION 1.

@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain kelima diterapkan 3 Des 2026. Konten project sudah asli; blog masih kosong.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keenam diterapkan 3 Des 2026. Konten project sudah asli; blog masih kosong.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -82,6 +82,7 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 ## 10. Open items
 
 - Detail konten asli (menyusul dari Rey).
+- Foto profil asli (placeholder monogram sementara).
 - Link repo untuk Virognosis (menyusul).
 
 ## 11. Revisi (2 Des 2026)
@@ -129,3 +130,7 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 
 - Foto profil diperbesar dari 96px ke 112px (80px di mobile); file crop diperbarui ke 224px.
 - Tiga post dummy dihapus; halaman Blog menampilkan "No post yet".
+
+## 16. Revisi keenam (3 Des 2026)
+
+- Foto profil asli dilepas sementara; avatar kembali ke placeholder inisial "RD" berbentuk bulat 112px (80px di mobile).

@@ -296,11 +296,14 @@ hr {
 
 .avatar {
   flex: none;
-  display: block;
+  display: grid;
+  place-items: center;
   width: 112px;
   height: 112px;
-  object-fit: cover;
   border: 1px solid var(--muted);
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: 1.25rem;
 }
 
 /* Entry lists on home, projects and writing */
@@ -417,5 +420,6 @@ hr {
   .avatar {
     width: 80px;
     height: 80px;
+    font-size: 1rem;
   }
 }
