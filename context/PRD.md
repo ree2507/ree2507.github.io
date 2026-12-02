@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain kedua diterapkan 2 Des 2026. Konten project dan writing masih placeholder.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain ketiga diterapkan 2 Des 2026. Konten project dan writing masih placeholder.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -16,14 +16,14 @@ Recruiter & hiring manager (prioritas), klien freelance, dan siapa pun yang mene
 
 | Route | Isi |
 |---|---|
-| `/` | Foto placeholder + nama lengkap + role + ajakan hire, about (deskripsi, experience, skills, education, languages), Selected Work (3 project → case study), Latest Writing (3 post), ikon sosial di header |
+| `/` | Foto placeholder + nama lengkap + role + ajakan hire, about (deskripsi, experience, competition, skills, education, languages), ikon sosial di header |
 | `/projects` | List per tahun; tiap item → case study |
 | `/projects/[slug]` | Case study: meta (title, year, role, stack, links) + body `Context / What I did / Result` |
 | `/writing` | List post, dikelompokkan per tahun |
 | `/writing/[slug]` | Post markdown bebas |
 | `/404` | Halaman standar |
 
-Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email placeholder).
+Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email reyhandanyahmohammad@gmail.com).
 
 ## 4. Konten
 
@@ -38,7 +38,7 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - CSS manual, satu stylesheet, CSS variables untuk dua tema. Tanpa Tailwind.
 - Font Inconsolata via `@fontsource` (self-host).
 - Palette terang: `#fff` bg / `#000` teks / `#999` muted / `#e6e6e6` border + satu aksen; dark setara.
-- Foto profil: placeholder monogram sampai foto asli ada; tanpa logo bergambar; favicon monogram SVG sederhana.
+- Foto profil: placeholder monogram sampai foto asli ada; tanpa logo bergambar; tanpa favicon.
 - Animasi hover ringan pada link (warna + underline), dimatikan untuk `prefers-reduced-motion`.
 
 ## 6. Deploy
@@ -83,7 +83,6 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 
 - Detail konten asli (menyusul dari Rey).
 - Foto profil asli (placeholder monogram sementara).
-- Email asli (saat ini placeholder).
 
 ## 11. Revisi (2 Des 2026)
 
@@ -100,3 +99,12 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - Border kotak pada tombol tema di header dihapus.
 - Baris ajakan hire ditambahkan di bawah teks role.
 - Experience, skills, education dan languages diisi dari konten Rey dan repo GitHub-nya.
+
+## 13. Revisi ketiga (2 Des 2026)
+
+- Favicon dihapus.
+- Email diganti ke alamat asli: reyhandanyahmohammad@gmail.com.
+- Home: paragraf about diberi headline "About me", digeser turun, dan diganti dengan bio lengkap.
+- Bagian Competition ditambahkan di bawah Experience (Competitive Programming · GEMASTIK XVIII 2025).
+- Skills: YOLO dihapus; Hugging Face, LangChain, pandas, NumPy, Matplotlib dan FastAPI ditambahkan; REST APIs diganti FastAPI.
+- Selected Work dan Writing dihapus dari home.

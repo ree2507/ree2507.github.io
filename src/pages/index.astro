@@ -1,12 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getCollection } from 'astro:content';
 import { site } from '../site';
-
-const projects = (await getCollection('projects')).sort((a, b) => b.data.year - a.data.year);
-const posts = (await getCollection('writing')).sort(
-  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
-);
 
 const experience = [
   {
@@ -60,7 +54,12 @@ const experience = [
     </div>
   </section>
 
-  <p>Hi there, i'm rey. {site.affiliation}</p>
+  <h2>About me</h2>
+  <p>
+    Hi there, i'm Rey. I'm a third-year Informatics Engineering student at Tadulako University
+    exploring Machine Learning (especially NLP and LLMs) alongside full-stack and API development.
+    Outside of coursework, I spend my time as a volunteer contributor to open-source projects.
+  </p>
 
   <h2>Experience</h2>
   {experience.map((job) => (
@@ -73,8 +72,17 @@ const experience = [
     </article>
   ))}
 
+  <h2>Competition</h2>
+  <article class="job">
+    <h3>Competitive Programming · GEMASTIK XVIII 2025</h3>
+    <p class="job-meta">Palu, Indonesia · Jul 2025 - Aug 2025</p>
+    <ul>
+      <li>Solved competitive programming problems in a team using C++.</li>
+    </ul>
+  </article>
+
   <h2>Skills</h2>
-  <p>Python · PyTorch · YOLO · Laravel · PHP · React · TypeScript · MySQL · SQLite · REST APIs · Git</p>
+  <p>Python · PyTorch · Hugging Face · LangChain · pandas · NumPy · Matplotlib · FastAPI · Laravel · PHP · React · TypeScript · MySQL · SQLite · Git</p>
 
   <h2>Education</h2>
   <article class="job">
@@ -88,34 +96,4 @@ const experience = [
     <li>English (intermediate)</li>
     <li>Manadonese (Manado dialect)</li>
   </ul>
-
-  <h2>Selected work</h2>
-  <ul class="entries">
-    {projects.slice(0, 3).map((project) => (
-      <li>
-        <a class="entry-title" href={`/projects/${project.id}/`}>{project.data.title}</a>
-        <span class="entry-meta">{project.data.year}</span>
-        <p class="entry-summary">{project.data.summary}</p>
-      </li>
-    ))}
-  </ul>
-  {projects.length === 0 && <p>Nothing here yet.</p>}
-
-  <h2>Writing</h2>
-  <ul class="entries">
-    {posts.slice(0, 3).map((post) => (
-      <li>
-        <a class="entry-title" href={`/writing/${post.id}/`}>{post.data.title}</a>
-        <span class="entry-meta">
-          {post.data.date.toLocaleDateString('en-US', {
-            year: 'numeric',
-            month: 'short',
-            day: 'numeric',
-          })}
-        </span>
-        <p class="entry-summary">{post.data.summary}</p>
-      </li>
-    ))}
-  </ul>
-  {posts.length === 0 && <p>Nothing here yet.</p>}
 </Base>

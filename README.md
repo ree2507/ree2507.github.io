@@ -13,15 +13,15 @@ Node 22.23.4 or newer is required by Astro 7.
 
 ## Content
 
-Project and post copy is placeholder (lorem ipsum) until the real content lands. The home about copy (experience, skills, education, languages) is filled in `src/pages/index.astro`.
+Project and post copy is placeholder (lorem ipsum) until the real content lands. The home about copy (description, experience, competition, skills, education, languages) is filled in `src/pages/index.astro`.
 
 - `src/content/projects/*.md`: case studies. Frontmatter has title, year, role, stack, summary and optional repo/live links. The body uses Context / What I did / Result headings.
 - `src/content/writing/*.md`: posts with title, date and summary frontmatter.
-- `src/site.ts`: site name, full name, role line, affiliation and the social contacts (GitHub, LinkedIn, Instagram, Threads, dummy email). The email is a placeholder until the real address is set.
+- `src/site.ts`: site name, full name, role line and the social contacts (GitHub, LinkedIn, Instagram, Threads, email).
 
 ## Structure
 
-- `src/pages/index.astro`: home, hero with avatar placeholder, about (description, experience, skills, education, languages), selected work and latest writing
+- `src/pages/index.astro`: home, hero with avatar placeholder, about (description, experience, competition, skills, education, languages)
 - `src/pages/projects/`: list and `[...slug].astro` case study template
 - `src/pages/writing/`: list and `[...slug].astro` post template
 - `src/pages/404.astro`
@@ -38,7 +38,7 @@ Project and post copy is placeholder (lorem ipsum) until the real content lands.
 - Links animate colour and underline on hover, as the owner asked. The transition is skipped under `prefers-reduced-motion`.
 - Entries are grouped by year in plain lists. No cards, no images, no page animation. The content is the design.
 - No client-side framework. The only JavaScript is the theme toggle, inline.
-- Social profiles are icon links in the header, each with an accessible name; the email is a dummy address until the real one exists.
+- Social profiles are icon links in the header, each with an accessible name; the email is a `mailto:` link.
 - About content sits on the home page; there is no separate About route, as the owner asked.
 - The profile photo is an initials placeholder (`.avatar` in `src/pages/index.astro`); swap it for an `<img>` when the real photo exists.
 
