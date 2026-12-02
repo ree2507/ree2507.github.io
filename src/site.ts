@@ -1,4 +1,4 @@
-// Placeholder values until real content is supplied.
+// Site identity and contacts.
 type Contact = { label: string; href: string; icon: string };
 
 export const site = {

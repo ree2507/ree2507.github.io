@@ -92,21 +92,10 @@ a:hover {
   padding-block: 2rem 1.5rem;
 }
 
-.site-name {
-  margin-right: auto;
-  font-weight: 700;
-  font-size: 1.125rem;
-  text-decoration: none;
-}
-
-.site-name:hover {
-  color: var(--text);
-  text-decoration: underline;
-}
-
 .site-header nav {
   display: flex;
   gap: 1.25rem;
+  margin-right: auto;
 }
 
 /* Underline fades in on hover; transparent decoration keeps the layout stable. */
@@ -170,7 +159,7 @@ a:hover {
   padding: 0.4rem;
   background: none;
   color: var(--muted);
-  border: 1px solid var(--muted);
+  border: 0;
   cursor: pointer;
 }
 
@@ -283,17 +272,26 @@ hr {
   margin: 0 0 0.35rem;
 }
 
-.fullname {
-  font-weight: 700;
-}
-
-.roles,
-.affiliation {
+.roles {
   color: var(--muted);
 }
 
-.affiliation {
-  font-size: 0.9375rem;
+.job {
+  margin-bottom: 1.75rem;
+}
+
+.job h3 {
+  margin: 0;
+}
+
+.job-meta {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.job ul {
+  margin: 0;
 }
 
 .avatar {
@@ -358,11 +356,6 @@ hr {
   color: var(--muted);
 }
 
-.email-line {
-  margin-top: 0.5rem;
-  color: var(--muted);
-}
-
 /* Footer */
 
 .site-footer {
@@ -401,12 +394,16 @@ hr {
   }
 
   .site-header nav {
-    order: 3;
-    width: 100%;
+    margin-right: 0;
+  }
+
+  .theme-toggle {
+    order: 1;
+    margin-left: auto;
   }
 
   .social {
-    order: 4;
+    order: 2;
     width: 100%;
   }
 

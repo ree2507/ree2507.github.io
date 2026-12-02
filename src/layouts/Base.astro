@@ -8,11 +8,11 @@ const { title = site.title, description = site.description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
 const nav = [
+  { href: '/', label: 'Home' },
   { href: '/projects/', label: 'Projects' },
   { href: '/writing/', label: 'Writing' },
-  { href: '/about/', label: 'About' },
 ];
-const isCurrent = (href) => path === href || path.startsWith(href);
+const isCurrent = (href) => (href === '/' ? path === '/' : path === href || path.startsWith(href));
 ---
 
 <!doctype html>
@@ -37,7 +37,6 @@ const isCurrent = (href) => path === href || path.startsWith(href);
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="wrap site-header">
-      <a class="site-name" href="/">Home</a>
       <nav aria-label="Main">
         {nav.map((item) => (
           <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>

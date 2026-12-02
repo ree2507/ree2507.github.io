@@ -13,18 +13,18 @@ Node 22.23.4 or newer is required by Astro 7.
 
 ## Content
 
-All copy is placeholder (lorem ipsum) until the real content lands.
+Project and post copy is placeholder (lorem ipsum) until the real content lands. The home about copy (experience, skills, education, languages) is filled in `src/pages/index.astro`.
 
 - `src/content/projects/*.md`: case studies. Frontmatter has title, year, role, stack, summary and optional repo/live links. The body uses Context / What I did / Result headings.
 - `src/content/writing/*.md`: posts with title, date and summary frontmatter.
-- `src/site.ts`: site name, full name, role line and the social contacts (GitHub, LinkedIn, Instagram, Threads, dummy email). The email is a placeholder until the real address is set.
+- `src/site.ts`: site name, full name, role line, affiliation and the social contacts (GitHub, LinkedIn, Instagram, Threads, dummy email). The email is a placeholder until the real address is set.
 
 ## Structure
 
-- `src/pages/index.astro`: home, hero with avatar placeholder, selected work and latest writing
+- `src/pages/index.astro`: home, hero with avatar placeholder, about (description, experience, skills, education, languages), selected work and latest writing
 - `src/pages/projects/`: list and `[...slug].astro` case study template
 - `src/pages/writing/`: list and `[...slug].astro` post template
-- `src/pages/about.astro`, `src/pages/404.astro`
+- `src/pages/404.astro`
 - `src/components/SocialLinks.astro`: icon links for the social profiles
 - `src/layouts/Base.astro`: head, header, footer, theme toggle
 - `src/styles/global.css`: the entire stylesheet
@@ -39,6 +39,7 @@ All copy is placeholder (lorem ipsum) until the real content lands.
 - Entries are grouped by year in plain lists. No cards, no images, no page animation. The content is the design.
 - No client-side framework. The only JavaScript is the theme toggle, inline.
 - Social profiles are icon links in the header, each with an accessible name; the email is a dummy address until the real one exists.
+- About content sits on the home page; there is no separate About route, as the owner asked.
 - The profile photo is an initials placeholder (`.avatar` in `src/pages/index.astro`); swap it for an `<img>` when the real photo exists.
 
 Design read: portfolio and blog for recruiters and clients, minimal typographic language, ENERGY 1 / RHYTHM 1 / MOTION 1.

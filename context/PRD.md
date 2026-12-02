@@ -1,6 +1,6 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain pertama diterapkan 2 Des 2026. Konten masih placeholder.
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain kedua diterapkan 2 Des 2026. Konten project dan writing masih placeholder.
 - Tanggal: 2026-12-02
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
@@ -16,20 +16,19 @@ Recruiter & hiring manager (prioritas), klien freelance, dan siapa pun yang mene
 
 | Route | Isi |
 |---|---|
-| `/` | Sapaan + foto placeholder + nama lengkap + role, Selected Work (3 project → case study), Latest Writing (3 post), ikon sosial di header |
+| `/` | Foto placeholder + nama lengkap + role + ajakan hire, about (deskripsi, experience, skills, education, languages), Selected Work (3 project → case study), Latest Writing (3 post), ikon sosial di header |
 | `/projects` | List per tahun; tiap item → case study |
 | `/projects/[slug]` | Case study: meta (title, year, role, stack, links) + body `Context / What I did / Result` |
 | `/writing` | List post, dikelompokkan per tahun |
 | `/writing/[slug]` | Post markdown bebas |
-| `/about` | Bio + experience + link CV (placeholder) + kontak |
 | `/404` | Halaman standar |
 
-Kontak: ikon sosial di header dan about (GitHub, LinkedIn, Instagram, Threads, email placeholder).
+Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email placeholder).
 
 ## 4. Konten
 
-100% dummy: judul project pun dummy (bukan nama repo asli), 3 project + 3 post contoh.
-Konten hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
+Project dan post 100% dummy: judul project pun dummy (bukan nama repo asli), 3 project + 3 post contoh. About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
+Konten project dan post hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
 
 ## 5. Stack & teknis
 
@@ -55,7 +54,7 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 | 1 | Tampilan + struktur home mengikuti referensi; blog menyatu dengan portfolio |
 | 2 | Blog ditulis sebagai Markdown di repo (bukan platform eksternal) |
 | 3 | Bahasa konten: Inggris |
-| 4 | Peta halaman: 4 route + template post + 404 (tabel §3) |
+| 4 | Peta halaman: home, projects, writing + template case study/post + 404 (tabel §3) |
 | 5 | Visual: mono untuk semuanya + **theme toggle** terang/gelap |
 | 6 | Tiap project punya halaman case study; body `Context / What I did / Result` |
 | 7 | Stack: Astro; hosting: GitHub Pages via repo `ree2507.github.io` |
@@ -63,7 +62,7 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 
 ## 8. Eksplisit DI LUAR scope v1
 
-- Konten asli (bio, project, post, experience)
+- Konten asli project dan post
 - Domain custom
 - Halaman talks/stages
 - Bilingual / i18n
@@ -93,3 +92,11 @@ Konten hidup sebagai file Markdown di content collections; mengganti konten asli
 - Link sosial pindah dari footer ke header sebagai ikon; footer tinggal copyright.
 - Toggle tema menjadi ikon matahari/bulan.
 - Animasi hover pada link.
+
+## 12. Revisi kedua (2 Des 2026)
+
+- Route `/about` dihapus; deskripsi, experience, skills, education dan languages tampil di home.
+- Navbar: Home dikelompokkan dengan Projects dan Writing; tautan About dihapus.
+- Border kotak pada tombol tema di header dihapus.
+- Baris ajakan hire ditambahkan di bawah teks role.
+- Experience, skills, education dan languages diisi dari konten Rey dan repo GitHub-nya.

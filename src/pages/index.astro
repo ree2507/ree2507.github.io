@@ -7,6 +7,46 @@ const projects = (await getCollection('projects')).sort((a, b) => b.data.year - 
 const posts = (await getCollection('writing')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );
+
+const experience = [
+  {
+    role: 'Open source contributor',
+    org: 'Nous Research',
+    type: 'Volunteer',
+    place: 'Remote, Indonesia',
+    period: '2026 - now',
+    points: [
+      'Actively contribute code, bug fixes, and feature implementations to open-source Python and Machine Learning repositories on GitHub.',
+      'Write clean, modular, and well-documented code adhering to industry best practices.',
+      'Collaborate with independent developers using Git version control, handling pull requests, code reviews, and issue tracking.',
+      'Refactor codebases and optimize data processing scripts to improve performance and maintainability.',
+    ],
+  },
+  {
+    role: 'Backend engineer',
+    org: 'Freelance',
+    type: 'Self-employed',
+    place: 'Remote, Indonesia',
+    period: '2026 - now',
+    points: [
+      'Built the Laravel REST API and MySQL schema for the Desa Lero Tatari village profile and CMS, covering officials, demographics, news, tourism, and user management.',
+      'Implemented Sanctum token authentication with super admin and operator roles.',
+      'Added a single public endpoint that returns all landing page data in one request.',
+    ],
+  },
+  {
+    role: 'Machine learning engineer',
+    org: 'Badan Pusat Statistik',
+    place: 'On-site, Indonesia',
+    period: 'Sep 2025 - Dec 2025',
+    points: [
+      'Processed and maintained large-scale population census datasets in the internal database to ensure data accuracy and integrity.',
+      'Performed data cleaning, manipulation, and exploratory data analysis (EDA) using Python and Microsoft Excel.',
+      'Developed prototype time-series forecasting models to analyze demographic trends and population growth patterns.',
+      'Explored database structures and executed queries to streamline data retrieval for statistical reporting.',
+    ],
+  },
+];
 ---
 
 <Base>
@@ -14,12 +54,40 @@ const posts = (await getCollection('writing')).sort(
     <!-- Initials placeholder; swap for <img src="/profile.jpg" alt="..."> when the photo exists. -->
     <div class="avatar" aria-hidden="true">RD</div>
     <div>
-      <h1>Hi there, i'm Rey.</h1>
-      <p class="fullname">{site.fullName}</p>
+      <h1>{site.fullName}</h1>
       <p class="roles">{site.role}</p>
-      <p class="affiliation">{site.affiliation}</p>
+      <p>I'm unemployed right now, hire me so i can make some money.</p>
     </div>
   </section>
+
+  <p>Hi there, i'm rey. {site.affiliation}</p>
+
+  <h2>Experience</h2>
+  {experience.map((job) => (
+    <article class="job">
+      <h3>{job.role} · {job.org}{job.type ? ` · ${job.type}` : ''}</h3>
+      <p class="job-meta">{job.place} · {job.period}</p>
+      <ul>
+        {job.points.map((point) => <li>{point}</li>)}
+      </ul>
+    </article>
+  ))}
+
+  <h2>Skills</h2>
+  <p>Python · PyTorch · YOLO · Laravel · PHP · React · TypeScript · MySQL · SQLite · REST APIs · Git</p>
+
+  <h2>Education</h2>
+  <article class="job">
+    <h3>S1 Informatics Engineering · Tadulako University</h3>
+    <p class="job-meta">Palu, Indonesia · 2023 - now</p>
+  </article>
+
+  <h2>Languages</h2>
+  <ul>
+    <li>Indonesian (native)</li>
+    <li>English (intermediate)</li>
+    <li>Manadonese (Manado dialect)</li>
+  </ul>
 
   <h2>Selected work</h2>
   <ul class="entries">
