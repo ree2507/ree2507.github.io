@@ -58,7 +58,7 @@ const isCurrent = (href) => (href === '/' ? path === '/' : path === href || path
       <slot />
     </main>
     <footer class="wrap site-footer">
-      <p>© {new Date().getFullYear()} {site.fullName}</p>
+      <p>© {new Date().getFullYear()} {site.fullName} · <a href={`mailto:${site.email}`}>{site.email}</a></p>
     </footer>
     <script is:inline>
       const root = document.documentElement;

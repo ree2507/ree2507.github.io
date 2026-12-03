@@ -7,12 +7,12 @@ export const site = {
   title: 'Rey | Portfolio',
   description: 'Portfolio and blog of Reyhan Dany, machine learning and backend engineer.',
   url: 'https://ree2507.github.io',
+  email: 'reyhandanyahmohammad@gmail.com',
   role: 'Machine learning engineer | Backend engineer | Software Maintainer',
   contacts: [
     { label: 'GitHub', href: 'https://github.com/ree2507', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/reyhandany/', icon: 'linkedin' },
     { label: 'Instagram', href: 'https://www.instagram.com/reyhandny/', icon: 'instagram' },
     { label: 'Threads', href: 'https://www.threads.com/@reyhandny_', icon: 'threads' },
-    { label: 'Email', href: 'mailto:reyhandanyahmohammad@gmail.com', icon: 'mail' },
   ] as Contact[],
 };

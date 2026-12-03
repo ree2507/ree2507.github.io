@@ -231,6 +231,12 @@ code {
   border-radius: 2px;
 }
 
+/* Long URLs in inline code would otherwise widen the page on small screens. */
+p code,
+li code {
+  overflow-wrap: anywhere;
+}
+
 pre {
   background: var(--code-bg);
   padding: 1rem;
