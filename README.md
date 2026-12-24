@@ -15,7 +15,7 @@ Node 22.23.4 or newer is required by Astro 7.
 
 Project copy is real (`src/content/projects/`). The blog reads from `src/content/writing/`. The home about copy (description, experience, competition, skills, education, languages) is filled in `src/pages/index.astro`.
 
-- `src/content/projects/*.md`: case studies. Frontmatter has title, date, period, role, stack, summary and optional repo/live links. `period` is the range shown on the page (e.g. Mar 2026 - May 2026); `date` is the start date and drives the list grouping and order. The body uses Context / What I did / Result headings.
+- `src/content/projects/*.md`: case studies. Frontmatter has title, date, period, role, stack, summary and optional repo/live links (`live` renders as Website). `period` is the range shown on the page (e.g. Mar 2026 - May 2026); `date` is the start date and drives the list grouping and order. The body uses Context / What I did / Result headings, with the stack listed under a Tech Stack heading after the body.
 - `src/content/writing/*.md`: posts with title, date and summary frontmatter.
 - `src/site.ts`: site name, full name, role line, the footer email and the social contacts (GitHub, LinkedIn, Instagram, Threads).
 

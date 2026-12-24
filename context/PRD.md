@@ -1,7 +1,7 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keenam diterapkan 3 Des 2026. Konten project sudah asli; blog masih kosong.
-- Tanggal: 2026-12-02
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keenam diterapkan 3 Des 2026. Per 24 Des 2026: 5 project asli dan 1 post blog sudah tayang.
+- Tanggal: 2026-12-02 (diperbarui 2026-12-24)
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
 ## 1. Tujuan
@@ -27,7 +27,7 @@ Kontak: ikon sosial di header (GitHub, LinkedIn, Instagram, Threads, email reyha
 
 ## 4. Konten
 
-Project sudah memakai data asli: Virognosis, Lero Tatari, dan Otomasi Pemilahan Sampah. Belum ada post; halaman blog hanya menampilkan "No post yet". About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
+Project sudah memakai data asli: Virognosis, Lero Tatari, Otomasi Pemilahan Sampah, Speculum, dan On-Air FISIP Untad. Blog berisi satu post (Memahami HTTP dan HTTPS, bahasa Inggris). About (bio, experience, skills, education, languages) memakai konten asli dari Rey dan ditulis di `src/pages/index.astro`.
 Konten project dan post hidup sebagai file Markdown di content collections; mengganti konten asli = edit MD, tanpa perubahan kode.
 
 ## 5. Stack & teknis
@@ -134,3 +134,18 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 ## 16. Revisi keenam (3 Des 2026)
 
 - Foto profil asli dilepas sementara; avatar kembali ke placeholder inisial "RD" berbentuk bulat 112px (80px di mobile).
+
+## 17. Revisi ketujuh (3-4 Des 2026)
+
+- Post blog pertama ditambahkan (Memahami HTTP dan HTTPS, bahasa Inggris, dengan tautan referensi) dan email ditampilkan di footer.
+- Case study Speculum ditambahkan; total 4 project.
+- Halaman detail project memakai field `live` (label Website) selain `repo` (label Repository).
+
+## 18. Revisi kedelapan (24 Des 2026)
+
+- Project On-Air FISIP Untad ditambahkan (periode Dec 2026 - Dec 2026, role Frontend Developer, stack React, Vite, Tailwind CSS, framer-motion, link website https://on-air-lac.vercel.app tanpa link repo).
+- Link repo Lero Tatari diganti ke website https://lerotatari.my.id/.
+- Tech stack di halaman detail project dipindah dari baris meta ke bawah body: heading "Tech Stack" lalu nama stack di baris berikutnya.
+- Home: role "Software Maintainer" diganti "Software Engineer" (hero dan experience).
+- Experience dan competition memakai format `Lokasi · Remote/Hybrid/On-site · periode`: Nous Research `Austin, Texas, United States · Remote · Nov 2026 - now`, Freelance `Palu, Indonesia · Remote · Oct 2026 - now`, BPS `Palu, Indonesia · On-site · Sep 2025 - Dec 2025`, GEMASTIK `Palu, Indonesia · Hybrid · Jul 2025 - Aug 2025`.
+- Verifikasi: `npm run build` sukses; halaman live `/`, `/projects/`, `/projects/on-air/`, `/projects/lero-tatari/` HTTP 200 dan memuat perubahan.
