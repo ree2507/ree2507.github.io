@@ -12,7 +12,7 @@ stack:
   - React
   - Pest
 summary: REST API and CMS for a village profile site, with token auth, role-based access and server-side input sanitizing.
-repo: https://github.com/aliefrisaldy/Lero-Tatari
+live: https://lerotatari.my.id/
 ---
 
 ## Context

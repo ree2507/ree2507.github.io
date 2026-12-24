@@ -4,10 +4,11 @@ import { site } from '../site';
 
 const experience = [
   {
-    role: 'Software Maintainer',
+    role: 'Software Engineer',
     org: 'Nous Research',
     type: 'Volunteer',
-    place: 'Remote, Indonesia',
+    place: 'Austin, Texas, United States',
+    mode: 'remote',
     period: 'Nov 2026 - now',
     points: [
       'Actively contribute code, bug fixes, and feature implementations to open-source Python and Machine Learning repositories on GitHub.',
@@ -20,7 +21,8 @@ const experience = [
     role: 'Backend Engineer',
     org: 'Freelance',
     type: 'Self-employed',
-    place: 'Remote, Indonesia',
+    place: 'Indonesia',
+    mode: 'remote',
     period: 'Oct 2026 - now',
     points: [
       'Build Laravel REST APIs backed by MySQL, covering authentication, role-based authorization, and CRUD for content managed through an admin CMS.',
@@ -34,6 +36,7 @@ const experience = [
     org: 'Badan Pusat Statistik Provinsi Sulawesi Tengah',
     type: 'Intern',
     place: 'Palu, Indonesia',
+    mode: 'on-site',
     period: 'Sep 2025 - Dec 2025',
     points: [
       'Processed and maintained large-scale population census datasets in the internal database to ensure data accuracy and integrity.',
@@ -67,7 +70,7 @@ const experience = [
   {experience.map((job) => (
     <article class="job">
       <h3>{job.role} · {job.org}{job.type ? ` · ${job.type}` : ''}</h3>
-      <p class="job-meta">{job.place} · {job.period}</p>
+      <p class="job-meta">{job.place} · {job.mode} · {job.period}</p>
       <ul>
         {job.points.map((point) => <li>{point}</li>)}
       </ul>
@@ -77,7 +80,7 @@ const experience = [
   <h2>Competition</h2>
   <article class="job">
     <h3>Programming Division · GEMASTIK XVIII 2025 · Kemendiktisaintek</h3>
-    <p class="job-meta">Palu, Indonesia · Jul 2025 - Aug 2025</p>
+    <p class="job-meta">Palu, Indonesia · on-site · Jul 2025 - Aug 2025</p>
     <ul>
       <li>Solved competitive programming problems in a team using C++.</li>
     </ul>
