@@ -1,7 +1,7 @@
 # PRD: Personal Portfolio
 
-- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keenam diterapkan 3 Des 2026. Per 24 Des 2026: 5 project asli dan 1 post blog sudah tayang.
-- Tanggal: 2026-12-02 (diperbarui 2026-12-24)
+- Status: v1 dibangun dan live di https://ree2507.github.io (2 Des 2026). Revisi desain keenam diterapkan 3 Des 2026. Per 27 Des 2026: 5 project asli dan 1 post blog tayang; revisi kesembilan versi branch `main` (role, about, experience) sudah live, sedangkan set revisi kesembilan lain (favicon, og:image, RSS, thumbnail, CTA) masih di branch `test-v2` dan belum di-merge.
+- Tanggal: 2026-12-02 (diperbarui 2026-12-27)
 - Referensi estetika: https://yggdrasil.id/ (mono, text-first, tanpa aset dekoratif)
 
 ## 1. Tujuan
@@ -149,3 +149,11 @@ Konten project dan post hidup sebagai file Markdown di content collections; meng
 - Home: role "Software Maintainer" diganti "Software Engineer" (hero dan experience).
 - Experience dan competition memakai format `Lokasi · Remote/Hybrid/On-site · periode`: Nous Research `Austin, Texas, United States · Remote · Nov 2026 - now`, Freelance `Palu, Indonesia · Remote · Oct 2026 - now`, BPS `Palu, Indonesia · On-site · Sep 2025 - Dec 2025`, GEMASTIK `Palu, Indonesia · Hybrid · Jul 2025 - Aug 2025`.
 - Verifikasi: `npm run build` sukses; halaman live `/`, `/projects/`, `/projects/on-air/`, `/projects/lero-tatari/` HTTP 200 dan memuat perubahan.
+
+## 19. Revisi kesembilan (27 Des 2026, branch `main`)
+
+- Role hero: "Machine learning engineer | Backend engineer | Software Engineer" menjadi "Machine learning engineer | Backend engineer | Open Source Contributor". Role experience Nous Research "Software Engineer" menjadi "Open Source Contributor".
+- About me ditambah kalimat bahwa sedang belajar jaringan untuk cybersecurity.
+- Experience Nous Research: periode "Nov 2026 - now" menjadi "May 2026 - now"; poin pertama menyebut repo `NousResearch/hermes-agent` dan `NousResearch/hermes-official-plugins`.
+- Experience Microsoft ditambahkan: Open Source Contributor · Volunteer · Redmond, Washington, United States · Remote · Dec 2026 - now, poin sama dengan Nous Research dengan repo `microsoft/PyRIT`.
+- Verifikasi: `npm run build` sukses (10 halaman); string baru dicek di `dist/index.html`.

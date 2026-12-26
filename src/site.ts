@@ -8,7 +8,7 @@ export const site = {
   description: 'Portfolio and blog of Reyhan Dany, machine learning and backend engineer.',
   url: 'https://ree2507.github.io',
   email: 'reyhandanyahmohammad@gmail.com',
-  role: 'Machine learning engineer | Backend engineer | Software Engineer',
+  role: 'Machine learning engineer | Backend engineer | Open Source Contributor',
   contacts: [
     { label: 'GitHub', href: 'https://github.com/ree2507', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/reyhandany/', icon: 'linkedin' },
